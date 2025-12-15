@@ -39,15 +39,4 @@ Assoc. Prof. Dr. Gül TOKDEMİR & Dr. Instr. Talha KARADENİZ
 ---
 
 ## Documents
-This section contains the official academic documents of the VR Anatomy project.
-The list will be expanded as new deliverables are completed.
-
-### Available Documents
-- [Literature Review](Literature-Review)
-- [Product Vision & Scope](Product-Vision-&-Scope)
-
-### Planned Documents
-- System Architecture & Design Decisions
-- Implementation Details
-- Testing & Validation
-- Conclusion & Future Work
+Pages will be added soon!
