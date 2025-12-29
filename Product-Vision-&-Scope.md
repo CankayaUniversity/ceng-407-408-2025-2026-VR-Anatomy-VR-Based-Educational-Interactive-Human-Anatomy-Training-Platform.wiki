@@ -6,7 +6,9 @@ This report has been prepared to present the product vision and scope of the VR 
 
 ## 1.2. Product Summary  
 
-VR Anatomy is an interactive educational application designed to help students who are health vocational high school students learn human anatomy more clearly and retain it more effectively in a virtual reality environment. The application aims to enable students to learn by experiencing, within VR, the three-dimensional form and basic relationships of anatomical structures that are difficult to grasp through two-dimensional textbook/atlas images. Rather than replacing existing resources, the system is positioned as a complementary tool and provides an immersive learning experience focused on selected anatomical systems. VR Anatomy uses a modular content structure. Upon launch, the student selects the anatomical system to study from a main menu in VR, after which the relevant scene, 3D models, and learning content are loaded. To keep the initial release feasible, the project focuses on a limited set of anatomical areas, enabling a manageable initial version while still offering a clear learning path. Inside the VR environment, students explore a central 3D anatomical model using basic XR interactions. When a structure is selected, it is highlighted and an information card appears within the user’s view, presenting the structure’s name and a brief description. Students can manipulate the model to strengthen spatial understanding, and they can reinforce learning through short quizzes that provide immediate feedback. Educational content including structure descriptions and quiz questions is delivered through JSON-based content files packaged with the application, supporting organized content management and easier future expansion. The system also includes an optional RAG-based AI Tutor that answers student questions using the provided learning materials. 
+VR Anatomy is an interactive educational application designed to help students who are health vocational high school students learn human anatomy more clearly and retain it more effectively in a virtual reality environment. The application aims to enable students to learn by experiencing, within VR, the three-dimensional form and basic relationships of anatomical structures that are difficult to grasp through two-dimensional textbook/atlas images. Rather than replacing existing resources, the system is positioned as a complementary tool and provides an immersive learning experience focused on selected anatomical systems. 
+
+VR Anatomy uses a modular content structure. Upon launch, the student selects the anatomical system to study from a main menu in VR, after which the relevant scene, 3D models, and learning content are loaded. To keep the initial release feasible, the project focuses on a limited set of anatomical areas, enabling a manageable initial version while still offering a clear learning path. Inside the VR environment, students explore a central 3D anatomical model using basic XR interactions. When a structure is selected, it is highlighted and an information card appears within the user’s view, presenting the structure’s name and a brief description. Students can manipulate the model to strengthen spatial understanding, and they can reinforce learning through short quizzes that provide immediate feedback. Educational content including structure descriptions and quiz questions is delivered through JSON-based content files packaged with the application, supporting organized content management and easier future expansion. The system also includes an optional RAG-based AI Tutor that answers student questions using the provided learning materials. 
 
 ---
 
@@ -98,75 +100,75 @@ The following user stories define the core goals that the VR Anatomy application
 
 #### US-S01 - Module Selection 
 
-* &nbsp; Role: Student 
+* &nbsp; **Role:** Student 
 
-* &nbsp; Goal: Select an anatomy module to study. 
+* &nbsp; **Goal:** Select an anatomy module to study. 
 
-* &nbsp; Benefit: Focus on a specific topic. 
+* &nbsp; **Benefit:** Focus on a specific topic. 
 
-* &nbsp; Priority: Must-have 
+* &nbsp; **Priority:** Must-have 
 
-* &nbsp; Acceptance Criteria: 
+* &nbsp; **Acceptance Criteria:** 
 
 > * &nbsp; AC1: When the application launches, a main menu is displayed in VR and available modules are listed. 
 > * &nbsp; AC2: When the student selects a module, the corresponding scene and module content are loaded and ready for interaction. 
 
 #### US-S02 - In-Module Navigation 
 
-* &nbsp; Role: Student 
+* &nbsp; **Role:** Student 
 
-* &nbsp; Goal: Return to the main menu and switch modules without closing the application. 
+* &nbsp; **Goal:** Return to the main menu and switch modules without closing the application. 
 
-* &nbsp; Benefit: Maintain a continuous learning flow. 
+* &nbsp; **Benefit:** Maintain a continuous learning flow. 
 
-* &nbsp; Priority: Must-have 
+* &nbsp; **Priority:** Must-have 
 
-* &nbsp; Acceptance Criteria: 
+* &nbsp; **Acceptance Criteria:** 
 
 > * &nbsp; AC1: While inside a module, the student can access an option to return to the main menu. 
 > * &nbsp; AC2: After returning to the main menu, the student can select another module and load it successfully. 
 
 #### US-S03 - Anatomical Structure Selection 
 
-* &nbsp; Role: Student 
+* &nbsp; **Role:** Student 
 
-* &nbsp; Goal: Select an anatomical structure in VR. 
+* &nbsp; **Goal:** Select an anatomical structure in VR. 
 
-* &nbsp; Benefit: Clearly identify the structure the student is examining. 
+* &nbsp; **Benefit:** Clearly identify the structure the student is examining. 
 
-* &nbsp; Priority: Must-have 
+* &nbsp; **Priority:** Must-have 
 
-* &nbsp; Acceptance Criteria: 
+* &nbsp; **Acceptance Criteria:** 
 
 > * &nbsp; AC1: The student can select a structure using VR interaction input available in the application. 
 > * &nbsp; AC2: When a structure is selected, the system provides a clear visual indication of the selection. 
 
 #### US-S04 - Grab \& Inspect (Holding and Examining a Structure) 
 
-* &nbsp; Role: Student 
+* &nbsp; **Role:** Student 
 
-* &nbsp; Goal: Examine a structure from different angles. 
+* &nbsp; **Goal:** Examine a structure from different angles. 
 
-* &nbsp; Benefit: Better understand the structure’s 3D form and spatial details. 
+* &nbsp; **Benefit:** Better understand the structure’s 3D form and spatial details. 
 
-* &nbsp; Priority: Must-have 
+* &nbsp; **Priority:** Must-have 
 
-* &nbsp; Acceptance Criteria: 
+* &nbsp; **Acceptance Criteria:** 
 
 > * &nbsp; AC1: Supported structures can be grabbed and released using VR controller input. 
 > * &nbsp; AC2: While grabbed, the structure can be rotated and inspected from multiple viewpoints. 
 
 #### US-S05 - Labels \& Info Card 
 
-* &nbsp; Role: Student 
+* &nbsp; **Role:** Student 
 
-* &nbsp; Goal: View the name and a short description for a selected structure. 
+* &nbsp; **Goal:** View the name and a short description for a selected structure. 
 
-* &nbsp; Benefit: Quickly learn basic information without breaking the study flow. 
+* &nbsp; **Benefit:** Quickly learn basic information without breaking the study flow. 
 
-* &nbsp; Priority: Must-have 
+* &nbsp; **Priority:** Must-have 
 
-* &nbsp; Acceptance Criteria: 
+* &nbsp; **Acceptance Criteria:** 
 
 > * &nbsp; AC1: When a structure is selected, its name is displayed clearly in the VR environment. 
 > * &nbsp; AC2: An information card displays a short, level appropriate description for the selected structure. 
@@ -174,15 +176,15 @@ The following user stories define the core goals that the VR Anatomy application
 
 #### US-S06 - Asking a Question to the AI Tutor Chat 
 
-* &nbsp; Role: Student 
+* &nbsp; **Role:** Student 
 
-* &nbsp; Goal: Open the AI Tutor Chat for the selected module and ask questions. 
+* &nbsp; **Goal:** Open the AI Tutor Chat for the selected module and ask questions. 
 
-* &nbsp; Benefit: Get quick explanations while studying the module content. 
+* &nbsp; **Benefit:** Get quick explanations while studying the module content. 
 
-* &nbsp; Priority: Must-have 
+* &nbsp; **Priority:** Must-have 
 
-* &nbsp; Acceptance Criteria: 
+* &nbsp; **Acceptance Criteria:** 
 
 > * &nbsp; AC1: The student can open the AI Tutor panel within the application. 
 > * &nbsp; AC2: The student can submit a question using an available VR input method.  
@@ -193,44 +195,44 @@ The following user stories define the core goals that the VR Anatomy application
 
 #### US-S07 - Quiz Mode Access 
 
-* &nbsp; Role: Student 
+* &nbsp; **Role:** Student 
 
-* &nbsp; Goal: Access Quiz Mode to reinforce knowledge 
+* &nbsp; **Goal:** Access Quiz Mode to reinforce knowledge 
 
-* &nbsp; Benefit: Enable quick self-assessment on specific topics. 
+* &nbsp; **Benefit:** Enable quick self-assessment on specific topics. 
 
-* &nbsp; Priority: Must-have 
+* &nbsp; **Priority:** Must-have 
 
-* &nbsp; Acceptance Criteria: 
+* &nbsp; **Acceptance Criteria:** 
 
 > * &nbsp; AC1: Students can access Quiz Mode directly from the main menu. 
 
 #### US-S08 - Answer and Feedback in Quiz Mode 
 
-* &nbsp; Role: Student 
+* &nbsp; **Role:** Student 
 
-* &nbsp; Goal: Solve multiple choice questions and receive immediate feedback 
+* &nbsp; **Goal:** Solve multiple choice questions and receive immediate feedback 
 
-* &nbsp; Benefit: Identify what students know and need to review 
+* &nbsp; **Benefit:** Identify what students know and need to review 
 
-* &nbsp; Priority: Must-have 
+* &nbsp; **Priority:** Must-have 
 
-* &nbsp; Acceptance Criteria: 
+* &nbsp; **Acceptance Criteria:** 
 
 > * &nbsp; AC1: The student can select an answer and submit it within the quiz interface. 
 > * &nbsp; AC2: After submission, the system provides correct or incorrect feedback immediately. 
 
 #### US-S09 - Review Mode 
 
-* &nbsp; Role: Student 
+* &nbsp; **Role:** Student 
 
-* &nbsp; Goal: Examine the selected anatomical model without automatic explanations 
+* &nbsp; **Goal:** Examine the selected anatomical model without automatic explanations 
 
-* &nbsp; Benefit: Enable focused review and instructor led explanation when needed 
+* &nbsp; **Benefit:** Enable focused review and instructor led explanation when needed 
 
-* &nbsp; Priority: Must-have 
+* &nbsp; **Priority:** Must-have 
 
-* &nbsp; Acceptance Criteria: 
+* &nbsp; **Acceptance Criteria:** 
 
 > * &nbsp; AC1: Review Mode can be accessed from the main menu or from within the module flow as defined by the application design. 
 > * &nbsp; AC2: In Review Mode, only the selected anatomical model assets are displayed for manipulation. 
@@ -238,15 +240,15 @@ The following user stories define the core goals that the VR Anatomy application
 
 #### US-S10 - Basic Comfort and Audio Settings 
 
-* &nbsp; Role: Student 
+* &nbsp; **Role:** Student 
 
-* &nbsp; Goal: Adjust basic settings to use the application comfortably 
+* &nbsp; **Goal:** Adjust basic settings to use the application comfortably 
 
-* &nbsp; Benefit: Better usability and comfort during VR sessions 
+* &nbsp; **Benefit:** Better usability and comfort during VR sessions 
 
-* &nbsp; Priority: Should-have 
+* &nbsp; **Priority:** Should-have 
 
-* &nbsp; Acceptance Criteria: 
+* &nbsp; **Acceptance Criteria:**
 
 > * &nbsp; AC1: A settings menu is accessible from the main menu. 
 > * &nbsp; AC2: Changes made in the settings take effect within the same session.
@@ -256,15 +258,15 @@ The following user stories define the core goals that the VR Anatomy application
 
 #### US-I01 - Running a Demo Flow in Class 
 
-* &nbsp; Role: Instructor 
+* &nbsp; **Role:** Instructor 
 
-* &nbsp; Goal: Guide students during VR Anatomy sessions without interacting with the VR application directly 
+* &nbsp; **Goal:** Guide students during VR Anatomy sessions without interacting with the VR application directly 
 
-* &nbsp; Benefit: Ensure a safe, structured, and curriculum aligned learning flow in classroom or laboratory use 
+* &nbsp; **Benefit:** Ensure a safe, structured, and curriculum aligned learning flow in classroom or laboratory use 
 
-* &nbsp; Priority: Should-have 
+* &nbsp; **Priority:** Should-have 
 
-* &nbsp; Acceptance Criteria: 
+* &nbsp; **Acceptance Criteria:** 
 
 > * &nbsp; AC1: The application supports individual single headset sessions, allowing a student to use VR while the instructor guides the activity externally.  
 > * &nbsp; AC2: The application provides a clear and predictable flow that can be followed without instructor interaction, including a visible main menu and a straightforward way for the student to start the learning experience.
