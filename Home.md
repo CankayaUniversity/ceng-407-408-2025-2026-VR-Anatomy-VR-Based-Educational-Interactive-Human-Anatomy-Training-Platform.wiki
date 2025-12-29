@@ -28,7 +28,6 @@ By moving beyond traditional 2D materials, VR Anatomy helps students better unde
 | Çağla Pelin Doğan | 202111026 |
 | Elifnaz Talas | 202111069 |
 | Öykü Çoban | 202111066 |
-| Elif Güngör | 202111077 |
 | Sena Akbaba | 202228003 |
 
 ---
@@ -45,9 +44,9 @@ The list will be expanded as new deliverables are completed.
 ### Available Documents
 - [Literature Review](Literature-Review)
 - [Product Vision & Scope](Product-Vision-&-Scope)
+- [System Architecture & Design Decisions](System-Architecture-&-Design-Decisions)
 
 ### Planned Documents
-- System Architecture & Design Decisions
 - Implementation Details
 - Testing & Validation
 - Conclusion & Future Work
