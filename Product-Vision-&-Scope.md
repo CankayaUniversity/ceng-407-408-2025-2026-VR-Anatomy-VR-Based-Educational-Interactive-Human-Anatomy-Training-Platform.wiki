@@ -279,53 +279,53 @@ The following user stories define the core goals that the VR Anatomy application
 
 Within the scope of this project, an initial version of a VR supported anatomy learning application will be developed. The goal of this initial version is to provide students with a clearer learning experience by enabling interactive, three dimensional exploration of anatomical content in a VR environment. The initial version includes the following capabilities: 
 
-* &nbsp; Module based structure and flow: When the application starts, the student selects an anatomy module from the main menu in VR. The content of the selected module is loaded and becomes available. In the initial release, the module set may be limited based on content production capacity. 
+* &nbsp; **Module based structure and flow:** When the application starts, the student selects an anatomy module from the main menu in VR. The content of the selected module is loaded and becomes available. In the initial release, the module set may be limited based on content production capacity. 
 
-* &nbsp; 3D visualization and exploration: Anatomical models are displayed in VR and can be examined from different viewpoints through standard exploration controls. 
+* &nbsp; **3D visualization and exploration:** Anatomical models are displayed in VR and can be examined from different viewpoints through standard exploration controls. 
 
-* &nbsp; Basic VR interactions: Students can interact with the content using VR controllers, including selecting structures and examining supported parts through grabbing, rotating, and releasing. 
+* &nbsp; **Basic VR interactions:** Students can interact with the content using VR controllers, including selecting structures and examining supported parts through grabbing, rotating, and releasing. 
 
-* &nbsp; Highlighting and information delivery: When a structure is selected, the system visually highlights the selection and displays the structure name and a short, level appropriate information card. The information card can be closed by the student. 
+* &nbsp; **Highlighting and information delivery:** When a structure is selected, the system visually highlights the selection and displays the structure name and a short, level appropriate information card. The information card can be closed by the student. 
 
-* &nbsp; Review Mode: A Review Mode is provided where only the assets of the selected anatomical model are displayed for free examine. In this mode, the system does not show information cards or automatic explanatory text, allowing instructor guided explanation when needed. 
+* &nbsp; **Review Mode:** A Review Mode is provided where only the assets of the selected anatomical model are displayed for free examine. In this mode, the system does not show information cards or automatic explanatory text, allowing instructor guided explanation when needed. 
 
-* &nbsp; Quiz Mode: Quiz Mode can be accessed directly from the main menu and can be used independently from module exploration. Multiple choice questions are presented on a VR panel, and the system provides immediate correct or incorrect feedback after an answer is submitted. 
+* &nbsp; **Quiz Mode:** Quiz Mode can be accessed directly from the main menu and can be used independently from module exploration. Multiple choice questions are presented on a VR panel, and the system provides immediate correct or incorrect feedback after an answer is submitted. 
 
-* &nbsp; AI Tutor Chat: The system provides question and answer support through an AI Tutor Chat interface that opens when the module is selected. Answers are generated based on the project provided learning content and are displayed within VR in a readable format. If relevant content is not available, the system returns a clear fallback message rather than guessing. 
+* &nbsp; **AI Tutor Chat:** The system provides question and answer support through an AI Tutor Chat interface that opens when the module is selected. Answers are generated based on the project provided learning content and are displayed within VR in a readable format. If relevant content is not available, the system returns a clear fallback message rather than guessing. 
 
-* &nbsp; Basic UI and settings: Core navigation and interface actions are included, such as returning to the main menu, switching modules, opening and closing panels, and basic comfort or audio settings. 
+* &nbsp; **Basic UI and settings:** Core navigation and interface actions are included, such as returning to the main menu, switching modules, opening and closing panels, and basic comfort or audio settings. 
 
-* &nbsp; Offline-capable core experience: The core learning experience runs using locally packaged content. If the AI Tutor service is unavailable, the AI chat feature is disabled or unavailable while the rest of the application remains usable.
+* &nbsp; **Offline-capable core experience:** The core learning experience runs using locally packaged content. If the AI Tutor service is unavailable, the AI chat feature is disabled or unavailable while the rest of the application remains usable.
 
 ## 6.2. Out of Scope 
 
 The following items are out of scope for the initial version of the project: 
 
-* &nbsp; Broad anatomy coverage: Full coverage of the entire human body and advanced level detail across all systems is not targeted. Content will remain limited and manageable based on production capacity. 
+* &nbsp; **Broad anatomy coverage:** Full coverage of the entire human body and advanced level detail across all systems is not targeted. Content will remain limited and manageable based on production capacity. 
 
-* &nbsp; Clinical and diagnostic use: The application is not designed for diagnosis, treatment guidance, clinical decision support, or processing patient related data. 
+* &nbsp; **Clinical and diagnostic use:** The application is not designed for diagnosis, treatment guidance, clinical decision support, or processing patient related data. 
 
-* &nbsp; Advanced medical simulation and procedure training: Features such as surgical simulation, medical procedure training, pathology and disease scenarios, and advanced haptic feedback are not included. 
+* &nbsp; **Advanced medical simulation and procedure training:** Features such as surgical simulation, medical procedure training, pathology and disease scenarios, and advanced haptic feedback are not included. 
 
-* &nbsp; Multi user VR experience: Multiplayer sessions, shared virtual classrooms, avatar based collaboration, and real time multi user interaction are not supported. 
+* &nbsp; **Multi user VR experience:** Multiplayer sessions, shared virtual classrooms, avatar based collaboration, and real time multi user interaction are not supported. 
 
-* &nbsp; Accounts and long term analytics: User accounts, authentication, role based access control, persistent progress tracking across sessions, detailed assessment reports, and long term learning analytics are not included. 
+* &nbsp; **Accounts and long term analytics:** User accounts, authentication, role based access control, persistent progress tracking across sessions, detailed assessment reports, and long term learning analytics are not included. 
 
-* &nbsp; Instructor specific interface and in app content authoring: A separate instructor interface and tools that allow adding or editing content during runtime are not included in the initial version. 
+* &nbsp; **Instructor specific interface and in app content authoring:** A separate instructor interface and tools that allow adding or editing content during runtime are not included in the initial version. 
 
-* &nbsp; Guaranteed AI accuracy and availability: The AI Tutor feature does not provide guarantees of correctness under all conditions and may be affected by connectivity or external service availability. When the AI service is unavailable, the core application features remain usable.
+* &nbsp; **Guaranteed AI accuracy and availability:** The AI Tutor feature does not provide guarantees of correctness under all conditions and may be affected by connectivity or external service availability. When the AI service is unavailable, the core application features remain usable.
 
 ## 6.3. Future Work 
 
 After the initial version, the product may be expanded depending on time, resources, and feedback gathered during use. Possible future improvements may include: 
 
-* &nbsp; Content expansion: Additional anatomical systems and a wider set of structures may be added in a modular manner to increase curriculum coverage. 
+* &nbsp; **Content expansion:** Additional anatomical systems and a wider set of structures may be added in a modular manner to increase curriculum coverage. 
 
-* &nbsp; Enriching the learning experience: The quiz section may be expanded with more varied questions, optional mini activities, and a more structured progression to support step by step learning. 
+* &nbsp; **Enriching the learning experience:** The quiz section may be expanded with more varied questions, optional mini activities, and a more structured progression to support step by step learning. 
 
-* &nbsp; AI Tutor improvements: If infrastructure allows, retrieval quality may be improved through better indexing and content organization. The system may also provide references to the learning material used to form answers, support multiple explanation levels, and optionally enable voice based question and answer. 
+* &nbsp; **AI Tutor improvements:** If infrastructure allows, retrieval quality may be improved through better indexing and content organization. The system may also provide references to the learning material used to form answers, support multiple explanation levels, and optionally enable voice based question and answer. 
 
-* &nbsp; Visual quality and performance: 3D assets may be further optimized, performance tuning and level of detail improvements may be applied, optional lightweight animations may be added, and additional comfort settings could be included. 
+* &nbsp; **Visual quality and performance:** 3D assets may be further optimized, performance tuning and level of detail improvements may be applied, optional lightweight animations may be added, and additional comfort settings could be included. 
 
 ---
 
