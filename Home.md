@@ -47,8 +47,7 @@ The list will be expanded as new deliverables are completed.
 - [System Architecture & Design Decisions](System-Architecture-&-Design-Decisions)
 - [Implementation Details](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-VR-Anatomy-VR-Based-Educational-Interactive-Human-Anatomy-Training-Platform/wiki/Implementation-Details)
 - [Project Report (CENG 407)](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-VR-Anatomy-VR-Based-Educational-Interactive-Human-Anatomy-Training-Platform/main/docs/forms/Project%20Report.pdf)
-
+- [Testing & Validation](Testing-&-Validation)
 
 ### Planned Documents
-- Testing & Validation
 - Conclusion & Future Work
