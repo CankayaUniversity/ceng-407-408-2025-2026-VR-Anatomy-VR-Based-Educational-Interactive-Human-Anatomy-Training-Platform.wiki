@@ -1,10 +1,6 @@
-# VR Anatomy – Testing & Validation
+# 1. Introduction
 
----
-
-## 1. Introduction
-
-### 1.1 Version Control
+## 1.1 Version Control
 
 | Version No | Description of Changes | Date |
 |---|---|---|
@@ -12,7 +8,7 @@
 
 ---
 
-### 1.2 Overview
+## 1.2 Overview
 
 The current document describes the test plan, test design, and test cases related to the VR Anatomy
 project. Testing is performed to verify the proper functioning of the system in the virtual reality
@@ -21,7 +17,7 @@ interacting with objects, AI-supported chatbot, and providing learning opportuni
 
 ---
 
-### 1.3 Scope
+## 1.3 Scope
 
 This document covers the functional testing of major features of the VR Anatomy application,
 including the visualization of the anatomical model, selecting objects, navigating through scenes, menu
@@ -30,7 +26,7 @@ implemented modules.
 
 ---
 
-### 1.4 Terminology
+## 1.4 Terminology
 
 | Acronym | Definition |
 |---|---|
@@ -44,44 +40,44 @@ implemented modules.
 
 ---
 
-## 2. Features to be Tested
+# 2. Features to be Tested
 
 This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.
 
-### 2.1 Free Explore (FE)
+## 2.1 Free Explore (FE)
 This feature enables users to interact with anatomical structure using VR controllers. When the user selects a structure, the system highlights it and may display related information.
 
-### 2.2 Quiz Module (QZ)
+## 2.2 Quiz Module (QZ)
 This feature provides quiz-based interaction to reinforce anatomical knowledge. Users can answer questions and receive feedback based on their selections.
 
-### 2.3 Chatbot (CB)
+## 2.3 Chatbot (CB)
 This feature allows users to communicate with an AI-based chatbot about anatomy using voice input and output. The chatbot is supported by an interactive avatar that provides visual feedback during interaction.
 
-### 2.4 Scene Navigation (SN)
+## 2.4 Scene Navigation (SN)
 This feature enables movement between scenes or sections of the application. It ensures that transitions between modules are correctly handled.
 
-### 2.5 Menu Interaction (MI)
+## 2.5 Menu Interaction (MI)
 This feature includes the main menu and in-application user interface interactions. It allows the user to start the experience, navigate between options, and access available learning modules.
 
 ---
 
-## 3. Features Not to be Tested
+# 3. Features Not to be Tested
 
 •	The “Learning Mode” feature is currently under development and is not included in the testing process at this stage.
 
 ---
 
-## 4. Item Pass/Fail Criteria
+# 4. Item Pass/Fail Criteria
 
 When the real output of the software is found to be the same as the predicted output mentioned in the test case, then the test case is said to have passed. When there is a difference between the expected and actual behavior of the software system, then the test case fails.
 
-### 4.1 Exit Criteria
+## 4.1 Exit Criteria
 
 Testing is considered successful when all planned test cases are executed, at least 90% of the test cases pass, and no critical functional errors remain in the application. High-priority test cases must pass before final submission.
 
 ---
 
-## 5. References
+# 5. References
 
 [1] 	VR Anatomy Literature Review, Version 1.0, 2026
 
@@ -95,29 +91,29 @@ Testing is considered successful when all planned test cases are executed, at le
 
 ---
 
-## 6. Test Design Specifications
+# 6. Test Design Specifications
 
-### 6.1 Free Explore (FE)
+## 6.1 Free Explore (FE)
 
-#### 6.1.1 Subfeatures to be tested
+### 6.1.1 Subfeatures to be tested
 
-##### 6.1.1.1 Highlighting selected region (FE.HL)
+#### 6.1.1.1 Highlighting selected region (FE.HL)
 After the user selects a specific anatomical region, this subfeature allows the system to display the related anatomical view. The surrounding structures gradually become transparent, while the selected region is visually emphasized for detailed examination.
 
-##### 6.1.1.2 Displaying structure information (FE.DI)
+#### 6.1.1.2 Displaying structure information (FE.DI)
 This subfeature shows the corresponding name after anatomical structure selection.
 
-##### 6.1.1.3 Info Screen (FE.IS)
+#### 6.1.1.3 Info Screen (FE.IS)
 This subfeature displays an information screen that explains VR controller usage before the user begins exploration.
 
-#### 6.1.2 Requirements
+### 6.1.2 Requirements
 **R1:** The system shall display a focused anatomical view when a region is selected and visually emphasize the selected region while surrounding structures become transparent.
 
 **R2:** The system shall display the name or related information of the selected anatomical structure.
 
 **R3:** The system shall display an instructional information screen explaining VR controller usage before the exploration phase begins.
 
-#### 6.1.3 Test Cases
+### 6.1.3 Test Cases
 
 | TC ID | Requirements | Priority | Scenario Description |
 |---|---|---|---|
@@ -130,32 +126,32 @@ This subfeature displays an information screen that explains VR controller usage
 
 ---
 
-### 6.2 Quiz Module (QZ)
+## 6.2 Quiz Module (QZ)
 
-#### 6.2.1 Subfeatures to be tested
+### 6.2.1 Subfeatures to be tested
 
-##### 6.2.1.1 Quiz Introduction Screen (QZ.IN)
+#### 6.2.1.1 Quiz Introduction Screen (QZ.IN)
 This subfeature displays an informational card before the quiz begins, providing details about the quiz flow and instructions to the user.
 
-##### 6.2.1.2 Countdown Mechanism (QZ.CD)
+#### 6.2.1.2 Countdown Mechanism (QZ.CD)
 This subfeature initiates a countdown before the quiz starts, allowing the user to prepare before answering questions.
 
-##### 6.2.1.3 Answer Evaluation and Feedback (QZ.AF)
+#### 6.2.1.3 Answer Evaluation and Feedback (QZ.AF)
 This subfeature evaluates the user’s answer and provides immediate visual feedback. Correct answers are highlighted in green, while incorrect answers are highlighted in red, followed by an informational card explaining the correct answer.
 
-##### 6.2.1.4 Time Management (QZ.TM)
+#### 6.2.1.4 Time Management (QZ.TM)
 This subfeature tracks the time allocated for each question. If the user fails to answer within the given time, the question is marked as unanswered.
 
-##### 6.2.1.5 Hint System (QZ.HS)
+#### 6.2.1.5 Hint System (QZ.HS)
 This subfeature provides a hint option if the user does not respond within a certain time, assisting the user in answering the question.
 
-##### 6.2.1.6 Result Analysis (QZ.RA)
+#### 6.2.1.6 Result Analysis (QZ.RA)
 This subfeature generates an analysis of the user’s performance after the quiz is completed, based on their answers.
 
-##### 6.2.1.7 Adaptive Question Difficulty (QZ.AD)
+#### 6.2.1.7 Adaptive Question Difficulty (QZ.AD)
 This subfeature dynamically adjusts the difficulty of questions. Initially, medium-level questions from different topics are presented. Based on the user's performance, subsequent questions are selected as easy or hard, depending on correctness.
 
-#### 6.2.2 Requirements
+### 6.2.2 Requirements
 **R4:** The system shall display an informational screen before the quiz begins, providing instructions and details about the quiz.
 
 **R5:** The system shall initiate a countdown before the quiz starts.
@@ -176,7 +172,7 @@ This subfeature dynamically adjusts the difficulty of questions. Initially, medi
 
 **R13:** The system shall adjust subsequent question difficulty based on the user’s previous answers.
 
-#### 6.2.3 Test Cases
+### 6.2.3 Test Cases
 
 | TC ID | Requirements | Priority | Scenario Description |
 |---|---|---|---|
@@ -196,32 +192,32 @@ This subfeature dynamically adjusts the difficulty of questions. Initially, medi
 
 ---
 
-### 6.3 Chatbot (CB)
+## 6.3 Chatbot (CB)
 
-#### 6.3.1 Subfeatures to be tested
+### 6.3.1 Subfeatures to be tested
 
-##### 6.3.1.1 Instruction Screen (CB.IS)
+#### 6.3.1.1 Instruction Screen (CB.IS)
 This subfeature displays an information screen before the chatbot interaction begins.
 
-##### 6.3.1.2 Speech-to-Text Input (CB.ST)
+#### 6.3.1.2 Speech-to-Text Input (CB.ST)
 This subfeature converts the user’s spoken input into text when the user presses the talk button, allowing voice-based interaction with the chatbot.
 
-##### 6.3.1.3 Automatic Question Submission (CB.AS)
+#### 6.3.1.3 Automatic Question Submission (CB.AS)
 This subfeature automatically submits the user’s question when the spoken input ends with the command “cevapla,” enabling hands-free interaction.
 
-##### 6.3.1.4 Manual Question Submission (CB.MS)
+#### 6.3.1.4 Manual Question Submission (CB.MS)
 This subfeature allows the user to manually send the recognized text as a question by pressing the ask button if automatic submission is not triggered.
 
-##### 6.3.1.5 AI-Based Response Generation (CB.AR)
+#### 6.3.1.5 AI-Based Response Generation (CB.AR)
 This subfeature sends the user’s question to the AI-based Gemini model in the background and retrieves the generated response.
 
-##### 6.3.1.6 Avatar-Supported Response Display (CB.AV)
+#### 6.3.1.6 Avatar-Supported Response Display (CB.AV)
 This subfeature presents the chatbot response together with the avatar, providing a visual representation of the interaction.
 
-##### 6.3.1.7 Audio Response Output (CB.AO)
+#### 6.3.1.7 Audio Response Output (CB.AO)
 This subfeature enables the avatar to explain the chatbot’s response through voice output when the user presses the listen button.
 
-#### 6.3.2 Requirements
+### 6.3.2 Requirements
 **R14:** The system shall display an instructional screen explaining the chatbot interface and button functionalities before the interaction begins.
 
 **R15:** The system shall convert the user’s spoken input into text when the talk button is pressed.
@@ -236,7 +232,7 @@ This subfeature enables the avatar to explain the chatbot’s response through v
 
 **R20:** The system shall provide an audio output of the chatbot’s response when the listen button is pressed.
 
-#### 6.3.3 Test Cases
+### 6.3.3 Test Cases
 
 | TC ID | Requirements | Priority | Scenario Description |
 |---|---|---|---|
@@ -255,27 +251,27 @@ This subfeature enables the avatar to explain the chatbot’s response through v
 
 ---
 
-### 6.4 Scene Navigation (SN)
+## 6.4 Scene Navigation (SN)
 
-#### 6.4.1 Subfeatures to be tested
+### 6.4.1 Subfeatures to be tested
 
-##### 6.4.1.1 Scene Transition from Menu (SN.MT)
+#### 6.4.1.1 Scene Transition from Menu (SN.MT)
 This subfeature allows the user to navigate from the main menu to the related scene by selecting the corresponding option.
 
-##### 6.4.1.2 In-Scene Navigation (SN.IN)
+#### 6.4.1.2 In-Scene Navigation (SN.IN)
 This subfeature allows the user to move between different sections or scenes within the application through available navigation controls.
 
-##### 6.4.1.3 Return to Menu (SN.RM)
+#### 6.4.1.3 Return to Menu (SN.RM)
 This subfeature allows the user to return to the main menu from an active scene using the defined input or navigation option.
 
-#### 6.4.2 Requirements
+### 6.4.2 Requirements
 **R21:** The system shall allow the user to navigate from the main menu to the corresponding scene by selecting the related option.
 
 **R22:** The system shall allow the user to navigate between different sections or scenes within the application using the available navigation controls.
 
 **R23:** The system shall allow the user to return to the main menu from an active scene using the defined input or navigation option.
 
-#### 6.4.3 Test Cases
+### 6.4.3 Test Cases
 
 | TC ID | Requirements | Priority | Scenario Description |
 |---|---|---|---|
@@ -286,26 +282,26 @@ This subfeature allows the user to return to the main menu from an active scene 
 
 ---
 
-### 6.5 Menu Interaction (MI)
+## 6.5 Menu Interaction (MI)
 
-#### 6.5.1 Subfeatures to be tested
+### 6.5.1 Subfeatures to be tested
 
-##### 6.5.1.1 Intro / Onboarding Screen (MI.IN)
+#### 6.5.1.1 Intro / Onboarding Screen (MI.IN)
 This subfeature displays an introductory scene at the start of the application, which can be skipped by the user and is shown only once per session.
 
-##### 6.5.1.2 Menu Display (MI.MD)
+#### 6.5.1.2 Menu Display (MI.MD)
 This subfeature ensures that the main menu is displayed correctly and all menu elements are visible and accessible to the user.
 
-##### 6.5.1.3 Menu Option Selection (MI.OS)
+#### 6.5.1.3 Menu Option Selection (MI.OS)
 This subfeature allows the user to select menu options using the VR controller and interact with the menu interface.
 
-##### 6.5.1.4 Button Functionality (MI.BF)
+#### 6.5.1.4 Button Functionality (MI.BF)
 This subfeature ensures that each menu button performs its intended action when selected by the user.
 
-##### 6.5.1.5 Menu Flow Control (MI.FC)
+#### 6.5.1.5 Menu Flow Control (MI.FC)
 This subfeature ensures that the user can navigate through the menu smoothly and access different parts of the application without errors.
 
-#### 6.5.2 Requirements
+### 6.5.2 Requirements
 **R24:** The system shall display an introductory scene when the application is launched and allow the user to either watch or skip it.
 
 **R25:** The system shall display the main menu correctly with all menu elements visible and accessible to the user.
@@ -316,7 +312,7 @@ This subfeature ensures that the user can navigate through the menu smoothly and
 
 **R28:** The system shall allow the user to navigate through the menu smoothly and access different parts of the application without errors.
 
-#### 6.5.3 Test Cases
+### 6.5.3 Test Cases
 
 | TC ID | Requirements | Priority | Scenario Description |
 |---|---|---|---|
@@ -329,9 +325,9 @@ This subfeature ensures that the user can navigate through the menu smoothly and
 
 ---
 
-## 7. Detailed Test Cases
+# 7. Detailed Test Cases
 
-### 7.1 FE.HL.01
+## 7.1 FE.HL.01
 
 | Field | Value |
 |---|---|
@@ -347,7 +343,7 @@ This subfeature ensures that the user can navigate through the menu smoothly and
 
 ---
 
-### 7.2 FE.HL.02
+## 7.2 FE.HL.02
 
 | Field | Value |
 |---|---|
@@ -363,7 +359,7 @@ This subfeature ensures that the user can navigate through the menu smoothly and
 
 ---
 
-### 7.3 FE.DI.01
+## 7.3 FE.DI.01
 
 | Field | Value |
 |---|---|
@@ -379,7 +375,7 @@ This subfeature ensures that the user can navigate through the menu smoothly and
 
 ---
 
-### 7.4 FE.IS.01
+## 7.4 FE.IS.01
 
 | Field | Value |
 |---|---|
@@ -395,7 +391,7 @@ This subfeature ensures that the user can navigate through the menu smoothly and
 
 ---
 
-### 7.5 FE.IS.02
+## 7.5 FE.IS.02
 
 | Field | Value |
 |---|---|
@@ -411,7 +407,7 @@ This subfeature ensures that the user can navigate through the menu smoothly and
 
 ---
 
-### 7.6 FE.IS.03
+## 7.6 FE.IS.03
 
 | Field | Value |
 |---|---|
