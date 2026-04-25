@@ -420,3 +420,565 @@ This subfeature ensures that the user can navigate through the menu smoothly and
 | Setup | Instruction screen is displayed. |
 | Procedure | [A01] Skip the instruction screen.<br>[V01] Observe system behavior.<br>[V02] Verify that the exploration mode starts correctly. |
 | Cleanup | Return to menu. |
+
+## 7.7 QZ.IN.01
+
+---
+
+| Field | Value |
+|---|---|
+| TC_ID | QZ.IN.01 |
+| Purpose | Verify that an informational screen is displayed before the quiz begins. |
+| Requirements | R4 |
+| Priority | High |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | The quiz module should be accessible from the menu. |
+| Setup | The application is running and the user is on the menu screen. |
+| Procedure | [A01] Open the quiz module from the menu.<br>[V01] Observe whether an informational screen appears before the quiz starts.<br>[V02] Verify that the screen provides quiz-related instructions and information. |
+| Cleanup | Proceed to the next screen. |
+
+## 7.8 QZ.CD.01
+
+---
+
+| Field | Value |
+|---|---|
+| TC_ID | QZ.CD.01 |
+| Purpose | Verify that a countdown is displayed before the first question appears. |
+| Requirements | R5 |
+| Priority | High |
+| Estimated Time Needed | 1 Minute |
+| Dependency | QZ.IN.01 should pass. |
+| Setup | The informational screen is displayed. |
+| Procedure | [A01] Continue from the informational screen.<br>[V01] Observe whether a countdown starts before the first question appears.<br>[V02] Verify that the first question is displayed immediately after the countdown ends. |
+| Cleanup | Continue the quiz. |
+
+---
+
+## 7.9 QZ.AF.01
+
+| Field | Value |
+|---|---|
+| TC_ID | QZ.AF.01 |
+| Purpose | Verify that the selected option is highlighted in green when the user answers correctly. |
+| Requirements | R6 |
+| Priority | High |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | The quiz question and answer options should be displayed correctly. |
+| Setup | A quiz question is active on the screen. |
+| Procedure | [A01] Read the displayed quiz question.<br>[A02] Select the correct answer option.<br>[V01] Observe the selected option after answering.<br>[V02] Verify that the selected option is highlighted in green. |
+| Cleanup | Proceed to the next question. |
+
+
+---
+
+## 7.10 QZ.AF.02
+
+| Field | Value |
+|---|---|
+| TC_ID | QZ.AF.02 |
+| Purpose | Verify that the selected option is highlighted in red and an explanation card is displayed when the user answers incorrectly. |
+| Requirements | R6, R7 |
+| Priority | High |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | The quiz question and answer options should be displayed correctly. |
+| Setup | A quiz question is active on the screen. |
+| Procedure | [A01] Read the displayed quiz question.<br>[A02] Select an incorrect answer option.<br>[V01] Observe the selected option after answering.<br>[V02] Verify that the selected option is highlighted in red.<br>[V03] Verify that an explanation card is displayed after the incorrect answer. |
+| Cleanup | Close the explanation card and continue the quiz. |
+
+---
+
+## 7.11 QZ.AF.03
+
+| Field | Value |
+|---|---|
+| TC_ID | QZ.AF.03 |
+| Purpose | Verify that the explanation card shown after an incorrect answer matches the correct answer and related information. |
+| Requirements | R7 |
+| Priority | Medium |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | QZ.AF.02 should pass. |
+| Setup | An explanation card is displayed after an incorrect answer. |
+| Procedure | [A01] Answer a question incorrectly.<br>[V01] Observe the explanation card displayed on the screen.<br>[V02] Verify that the explanation card includes the correct answer.<br>[V03] Verify that the explanation content is related to the question. |
+| Cleanup | Close the explanation card. |
+
+---
+
+## 7.12 QZ.TM.01
+
+| Field | Value |
+|---|---|
+| TC_ID | QZ.TM.01 |
+| Purpose | Verify that the system applies a time limit for answering each question. |
+| Requirements | R8 |
+| Priority | High |
+| Estimated Time Needed | 1 Minute |
+| Dependency | A quiz question should be active on the screen. |
+| Setup | The quiz has started and a question is displayed. |
+| Procedure | [A01] Start a quiz question.<br>[V01] Observe the question screen.<br>[V02] Verify that the system displays or applies a time limit for answering. |
+| Cleanup | Proceed to the next question or return to the quiz flow. |
+
+---
+
+## 7.13 QZ.TM.02
+
+| Field | Value |
+|---|---|
+| TC_ID | QZ.TM.02 |
+| Purpose | Verify that a question is marked as unanswered when the time expires. |
+| Requirements | R9 |
+| Priority | High |
+| Estimated Time Needed | 1 Minute |
+| Dependency | QZ.TM.01 should pass. |
+| Setup | A timed quiz question is displayed. |
+| Procedure | [A01] Start the question and do not select any answer.<br>[A02] Wait until the time expires.<br>[V01] Observe the result after the timer ends.<br>[V02] Verify that the question is marked as unanswered. |
+| Cleanup | Proceed to the next question. |
+
+---
+
+## 7.14 QZ.HS.01
+
+| Field | Value |
+|---|---|
+| TC_ID | QZ.HS.01 |
+| Purpose | Verify that the hint button appears after a certain period without answering. |
+| Requirements | R10 |
+| Priority | High |
+| Estimated Time Needed | 1 Minute |
+| Dependency | A quiz question should remain unanswered for a certain duration. |
+| Setup | A quiz question is displayed on the screen. |
+| Procedure | [A01] Start a quiz question.<br>[A02] Do not answer the question for a certain period.<br>[V01] Observe the screen while waiting.<br>[V02] Verify that the hint button appears after the required waiting time. |
+| Cleanup | Continue the quiz. |
+
+---
+
+## 7.15 QZ.RA.01
+
+| Field | Value |
+|---|---|
+| TC_ID | QZ.RA.01 |
+| Purpose | Verify that a performance analysis screen is displayed based on the user’s answers after the quiz is completed. |
+| Requirements | R11 |
+| Priority | High |
+| Estimated Time Needed | 5 Minutes |
+| Dependency | The quiz should be completed. |
+| Setup | The user is at the final stage of the quiz. |
+| Procedure | [A01] Complete all quiz questions.<br>[V01] Observe the screen shown after the quiz ends.<br>[V02] Verify that a performance analysis screen is displayed.<br>[V03] Verify that the analysis is based on the user’s answers. |
+| Cleanup | Return to the menu. |
+
+
+---
+
+## 7.16 QZ.RA.02
+
+| Field | Value |
+|---|---|
+| TC_ID | QZ.RA.02 |
+| Purpose | Verify that the analysis result changes according to different answer patterns. |
+| Requirements | R11 |
+| Priority | Medium |
+| Estimated Time Needed | 5 Minutes |
+| Dependency | QZ.RA.01 should pass. |
+| Setup | The quiz can be repeated with different answer patterns. |
+| Procedure | [A01] Complete the quiz with mostly correct answers.<br>[V01] Observe the analysis result.<br>[A02] Restart the quiz.<br>[A03] Complete the quiz with mostly incorrect or unanswered questions.<br>[V02] Observe the new analysis result.<br>[V03] Verify that the analysis result changes according to the user’s performance. |
+| Cleanup | Return to the menu. |
+
+---
+
+## 7.17 QZ.AD.01
+
+| Field | Value |
+|---|---|
+| TC_ID | QZ.AD.01 |
+| Purpose | Verify that the initial questions are medium-level questions selected from different topics. |
+| Requirements | R12 |
+| Priority | High |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | The adaptive quiz system should be active. |
+| Setup | The quiz has not started yet. |
+| Procedure | [A01] Start the quiz.<br>[V01] Observe the first questions presented by the system.<br>[V02] Verify that the initial questions are medium-level.<br>[V03] Verify that these questions are selected from different topics. |
+| Cleanup | Continue the quiz. |
+
+---
+
+## 7.18 QZ.AD.02
+
+| Field | Value |
+|---|---|
+| TC_ID | QZ.AD.02 |
+| Purpose | Verify that the following questions become harder when the user answers correctly. |
+| Requirements | R13 |
+| Priority | High |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | QZ.AD.01 should pass. |
+| Setup | The quiz is running with adaptive difficulty enabled. |
+| Procedure | [A01] Start the quiz.<br>[A02] Answer the initial topic questions correctly.<br>[V01] Observe the difficulty level of the following questions.<br>[V02] Verify that the next questions become harder after correct answers. |
+| Cleanup | Continue or finish the quiz. |
+
+---
+
+## 7.19 QZ.AD.03
+
+| Field | Value |
+|---|---|
+| TC_ID | QZ.AD.03 |
+| Purpose | Verify that the following questions become easier when the user answers incorrectly. |
+| Requirements | R13 |
+| Priority | High |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | QZ.AD.01 should pass. |
+| Setup | The quiz is running with adaptive difficulty enabled. |
+| Procedure | [A01] Start the quiz.<br>[A02] Answer the initial topic questions incorrectly.<br>[V01] Observe the difficulty level of the following questions.<br>[V02] Verify that the next questions become easier after incorrect answers. |
+| Cleanup | Continue or finish the quiz. |
+
+---
+
+## 7.20 CB.IS.01
+
+| Field | Value |
+|---|---|
+| TC_ID | CB.IS.01 |
+| Purpose | Verify that an instructional screen is displayed before chatbot interaction begins. |
+| Requirements | R14 |
+| Priority | High |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | The chatbot module should be accessible. |
+| Setup | The application is running and the user is at the main menu. |
+| Procedure | [A01] Enter the chatbot module.<br>[V01] Observe whether the instructional screen appears.<br>[V02] Verify that the screen includes explanations about buttons and interaction. |
+| Cleanup | Proceed to the chatbot interface. |
+
+---
+
+## 7.21 CB.ST.01
+
+| Field | Value |
+|---|---|
+| TC_ID | CB.ST.01 |
+| Purpose | Verify that spoken input is converted into text using speech-to-text. |
+| Requirements | R15 |
+| Priority | High |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | CB.IS.01 should pass. |
+| Setup | The chatbot interface is open. |
+| Procedure | [A01] Press the talk button.<br>[A02] Speak a question clearly.<br>[V01] Observe the recognized text.<br>[V02] Verify that the spoken input is converted into text correctly. |
+| Cleanup | Clear input field if necessary. |
+
+---
+
+## 7.22 CB.ST.02
+
+| Field | Value |
+|---|---|
+| TC_ID | CB.ST.02 |
+| Purpose | Verify that different spoken inputs are correctly converted into text. |
+| Requirements | R15 |
+| Priority | Medium |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | CB.ST.01 should pass. |
+| Setup | The chatbot interface is open and the talk button is functional. |
+| Procedure | [A01] Press the talk button.<br>[A02] Speak an anatomy-related question.<br>[V01] Observe the recognized text.<br>[A03] Repeat the process with a different question.<br>[V02] Verify that the new spoken input is correctly converted into text.<br>[V03] Compare the spoken input with the displayed text for accuracy. |
+| Cleanup | Clear input field if necessary. |
+
+---
+
+## 7.23 CB.AS.01
+
+| Field | Value |
+|---|---|
+| TC_ID | CB.AS.01 |
+| Purpose | Verify that the system automatically submits the question when “cevapla” is used. |
+| Requirements | R16 |
+| Priority | High |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | CB.ST.01 should pass. |
+| Setup | The chatbot interface is active. |
+| Procedure | [A01] Press the talk button.<br>[A02] Speak a question ending with “cevapla.”<br>[V01] Observe whether the system automatically submits the question.<br>[V02] Verify that the response is generated without pressing the ask button. |
+| Cleanup | Wait for response completion. |
+
+---
+
+## 7.24 CB.AS.02
+
+| Field | Value |
+|---|---|
+| TC_ID | CB.AS.02 |
+| Purpose | Verify that the system does not automatically submit the question when the “cevapla” command is not used. |
+| Requirements | R16 |
+| Priority | Medium |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | CB.ST.01 should pass. |
+| Setup | The chatbot interface is open and the talk button is functional. |
+| Procedure | [A01] Press the talk button.<br>[A02] Speak a question without ending it with “cevapla.”<br>[V01] Observe whether the recognized text appears.<br>[V02] Verify that the system does not automatically submit the question.<br>[V03] Verify that the user can still manually submit the question using the ask button. |
+| Cleanup | Clear the input field if necessary. |
+
+---
+
+## 7.25 CB.MS.01
+
+| Field | Value |
+|---|---|
+| TC_ID | CB.MS.01 |
+| Purpose | Verify that the user can manually submit a question. |
+| Requirements | R17 |
+| Priority | High |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | CB.ST.01 should pass. |
+| Setup | The chatbot interface is open. |
+| Procedure | [A01] Press the talk button.<br>[A02] Speak a question without saying “cevapla.”<br>[A03] Press the ask button.<br>[V01] Observe whether the question is submitted.<br>[V02] Verify that the system processes the question correctly. |
+| Cleanup | Wait for response. |
+
+---
+
+## 7.26 CB.AR.01
+
+| Field | Value |
+|---|---|
+| TC_ID | CB.AR.01 |
+| Purpose | Verify that the system retrieves a response from the Gemini-based AI model. |
+| Requirements | R18 |
+| Priority | High |
+| Estimated Time Needed | 4 Minutes |
+| Dependency | CB.MS.01 or CB.AS.01 should pass. |
+| Setup | The chatbot interface is active and connected. |
+| Procedure | [A01] Submit an anatomy-related question.<br>[V01] Observe whether a response is generated.<br>[V02] Verify that the system retrieves the response from the AI model.<br>[V03] Verify that the response is relevant to the question. |
+| Cleanup | None. |
+
+---
+
+## 7.27 CB.AR.02
+
+| Field | Value |
+|---|---|
+| TC_ID | CB.AR.02 |
+| Purpose | Verify that the system generates responses for multiple submitted questions. |
+| Requirements | R18 |
+| Priority | Medium |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | CB.AR.01 should pass. |
+| Setup | The chatbot interface is active and connected to the AI model. |
+| Procedure | [A01] Submit an anatomy-related question.<br>[V01] Observe the generated response.<br>[A02] Submit a different question.<br>[V02] Observe the new response.<br>[A03] Submit additional questions consecutively.<br>[V03] Verify that each question receives a corresponding response.<br>[V04] Verify that the responses are updated correctly for each input. |
+| Cleanup | None. |
+
+---
+
+## 7.28 CB.AV.01
+
+| Field | Value |
+|---|---|
+| TC_ID | CB.AV.01 |
+| Purpose | Verify that the chatbot response is displayed together with the avatar. |
+| Requirements | R19 |
+| Priority | High |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | CB.AR.01 should pass. |
+| Setup | A chatbot response is available. |
+| Procedure | [A01] Submit a question.<br>[V01] Observe the chatbot response.<br>[V02] Verify that the avatar is displayed along with the response.<br>[V03] Verify that the avatar remains visible during interaction. |
+| Cleanup | None. |
+
+---
+
+## 7.29 CB.AV.02
+
+| Field | Value |
+|---|---|
+| TC_ID | CB.AV.02 |
+| Purpose | Verify that the avatar remains visible during the response display. |
+| Requirements | R19 |
+| Priority | Medium |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | CB.AV.01 should pass. |
+| Setup | The chatbot interface is open and a response is available. |
+| Procedure | [A01] Submit a question to the chatbot.<br>[V01] Observe the response area during the system response.<br>[V02] Verify that the avatar remains visible while the response is displayed.<br>[V03] Verify that the avatar is not hidden or removed during the interaction. |
+| Cleanup | None. |
+
+---
+
+## 7.30 CB.AO.01
+
+| Field | Value |
+|---|---|
+| TC_ID | CB.AO.01 |
+| Purpose | Verify that the system provides audio output of the chatbot response. |
+| Requirements | R20 |
+| Priority | High |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | CB.AR.01 should pass. |
+| Setup | A chatbot response is displayed. |
+| Procedure | [A01] Press the listen button.<br>[V01] Observe whether audio output starts.<br>[V02] Verify that the response is spoken clearly. |
+| Cleanup | Stop audio playback if needed. |
+
+---
+
+## 7.31 CB.AO.02
+
+| Field | Value |
+|---|---|
+| TC_ID | CB.AO.02 |
+| Purpose | Verify that the audio output matches the displayed chatbot response. |
+| Requirements | R20 |
+| Priority | High |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | CB.AO.01 should pass. |
+| Setup | A chatbot response is available. |
+| Procedure | [A01] Press the listen button.<br>[V01] Listen to the audio output.<br>[V02] Compare the spoken output with the displayed text.<br>[V03] Verify that both outputs match. |
+| Cleanup | None. |
+
+---
+
+## 7.32 SN.MT.01
+
+| Field | Value |
+|---|---|
+| TC_ID | SN.MT.01 |
+| Purpose | Verify that selecting an option from the main menu opens the correct scene. |
+| Requirements | R21 |
+| Priority | High |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | Menu Interaction test cases should pass. |
+| Setup | The application is running and the main menu is displayed. |
+| Procedure | [A01] Open the main menu.<br>[A02] Select a menu option using the VR controller.<br>[V01] Observe whether the selected scene is loaded.<br>[V02] Verify that the loaded scene corresponds to the selected menu option.<br>[V03] Verify that the scene is displayed without missing elements or errors. |
+| Cleanup | Return to the main menu. |
+
+---
+
+## 7.33 SN.IN.01
+
+| Field | Value |
+|---|---|
+| TC_ID | SN.IN.01 |
+| Purpose | Verify that the user can navigate between scenes or sections using available controls. |
+| Requirements | R22 |
+| Priority | High |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | SN.MT.01 should pass. |
+| Setup | The user is inside an active scene with navigation controls available. |
+| Procedure | [A01] Start from an active scene.<br>[A02] Use the available navigation control (button/interaction).<br>[A03] Trigger a transition to another section or scene.<br>[V01] Observe whether the new scene or section is loaded.<br>[V02] Verify that the navigation control responds correctly.<br>[V03] Verify that the system remains interactive after navigation. |
+| Cleanup | Return to the main menu. |
+
+---
+
+## 7.34 SN.RM.01
+
+| Field | Value |
+|---|---|
+| TC_ID | SN.RM.01 |
+| Purpose | Verify that the user can return to the main menu from an active scene. |
+| Requirements | R23 |
+| Priority | High |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | SN.MT.01 should pass. |
+| Setup | The user is inside an active scene. |
+| Procedure | [A01] While in an active scene, press the return-to-menu input or button.<br>[V01] Observe whether the main menu is loaded.<br>[V02] Verify that the application returns to the main menu without errors.<br>[V03] Verify that the menu is fully functional after returning. |
+| Cleanup | None. |
+
+---
+
+## 7.35 SN.RM.02
+
+| Field | Value |
+|---|---|
+| TC_ID | SN.RM.02 |
+| Purpose | Verify that the main menu is loaded correctly after returning from different active scenes. |
+| Requirements | R23 |
+| Priority | Medium |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | SN.RM.01 should pass. |
+| Setup | The application contains multiple scenes. |
+| Procedure | [A01] Navigate to a scene from the main menu.<br>[A02] Return to the main menu.<br>[A03] Navigate to a different scene.<br>[A04] Return to the main menu again.<br>[V01] Observe whether the main menu loads correctly each time.<br>[V02] Verify that no visual or functional errors occur.<br>[V03] Verify that the menu remains usable after multiple returns. |
+| Cleanup | Return to the main menu or close the application. |
+
+---
+
+## 7.36 MI.IN.01
+
+| Field | Value |
+|---|---|
+| TC_ID | MI.IN.01 |
+| Purpose | Verify that the introductory scene is displayed when the application starts. |
+| Requirements | R24 |
+| Priority | High |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | The application should start successfully. |
+| Setup | The application is closed before the test begins. |
+| Procedure | [A01] Launch the application.<br>[V01] Observe whether the introductory scene appears at the start of the application.<br>[V02] Verify that the introductory content is displayed correctly. |
+| Cleanup | Close the application or proceed to the next screen. |
+
+---
+
+## 7.37 MI.IN.02
+
+| Field | Value |
+|---|---|
+| TC_ID | MI.IN.02 |
+| Purpose | Verify that the user can skip the introductory scene and access the main menu. |
+| Requirements | R24 |
+| Priority | High |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | MI.IN.01 should pass. |
+| Setup | The application has just been launched and the introductory scene is displayed. |
+| Procedure | [A01] Launch the application.<br>[A02] Wait until the introductory scene appears.<br>[A03] Select the skip option.<br>[V01] Observe whether the introductory scene is closed.<br>[V02] Verify that the main menu is displayed correctly after skipping. |
+| Cleanup | Return to the initial menu state. |
+
+---
+
+## 7.38 MI.MD.01
+
+| Field | Value |
+|---|---|
+| TC_ID | MI.MD.01 |
+| Purpose | Verify that the main menu is displayed correctly. |
+| Requirements | R25 |
+| Priority | High |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | The application should be running correctly. |
+| Setup | The user is on the main menu. |
+| Procedure | [A01] Open the main menu.<br>[V01] Observe the menu layout.<br>[V02] Verify that all menu elements are visible.<br>[V03] Verify that the menu is readable and accessible in the VR environment. |
+| Cleanup | None. |
+
+---
+
+## 7.39 MI.OS.01
+
+| Field | Value |
+|---|---|
+| TC_ID | MI.OS.01 |
+| Purpose | Verify that the user can select menu options using the VR controller. |
+| Requirements | R26 |
+| Priority | High |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | MI.MD.01 should pass. |
+| Setup | The main menu is displayed and the VR controller is active. |
+| Procedure | [A01] Point to a menu option using the VR controller.<br>[A02] Press the selection input on the controller.<br>[V01] Observe whether the selected menu option responds to the input.<br>[V02] Verify that the system accepts the selection correctly. |
+| Cleanup | Return to the main menu if another scene is opened. |
+
+---
+
+## 7.40 MI.BF.01
+
+| Field | Value |
+|---|---|
+| TC_ID | MI.BF.01 |
+| Purpose | Verify that each menu button performs its intended action. |
+| Requirements | R27 |
+| Priority | High |
+| Estimated Time Needed | 4 Minutes |
+| Dependency | MI.OS.01 should pass. |
+| Setup | The user is on the main menu and all menu buttons are accessible. |
+| Procedure | [A01] Select the first menu button.<br>[V01] Verify that the corresponding function is executed correctly.<br>[A02] Return to the main menu if necessary.<br>[A03] Select another menu button.<br>[V02] Verify that the second button performs its intended action.<br>[A04] Repeat the same process for the remaining menu buttons. |
+| Cleanup | Return to the main menu. |
+
+---
+
+## 7.41 MI.FC.01
+
+| Field | Value |
+|---|---|
+| TC_ID | MI.FC.01 |
+| Purpose | Verify that the user can navigate through the menu and access different parts of the application without errors. |
+| Requirements | R28 |
+| Priority | High |
+| Estimated Time Needed | 4 Minutes |
+| Dependency | MI.BF.01 should pass. |
+| Setup | The application is running and the main menu is displayed. |
+| Procedure | [A01] Open the main menu.<br>[A02] Select one menu option and navigate to the related section.<br>[A03] Return to the main menu.<br>[A04] Select another menu option.<br>[V01] Observe whether the user can move through the menu flow without interruption.<br>[V02] Verify that different parts of the application can be accessed without errors.<br>[V03] Verify that returning to and using the menu again does not cause any issue. |
+| Cleanup | Return to the main menu or close the application. |
