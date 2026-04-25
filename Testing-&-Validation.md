@@ -421,9 +421,9 @@ This subfeature ensures that the user can navigate through the menu smoothly and
 | Procedure | [A01] Skip the instruction screen.<br>[V01] Observe system behavior.<br>[V02] Verify that the exploration mode starts correctly. |
 | Cleanup | Return to menu. |
 
-## 7.7 QZ.IN.01
-
 ---
+
+## 7.7 QZ.IN.01
 
 | Field | Value |
 |---|---|
@@ -437,9 +437,10 @@ This subfeature ensures that the user can navigate through the menu smoothly and
 | Procedure | [A01] Open the quiz module from the menu.<br>[V01] Observe whether an informational screen appears before the quiz starts.<br>[V02] Verify that the screen provides quiz-related instructions and information. |
 | Cleanup | Proceed to the next screen. |
 
+---
+
 ## 7.8 QZ.CD.01
 
----
 
 | Field | Value |
 |---|---|
