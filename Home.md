@@ -51,7 +51,7 @@ The list will be expanded as new deliverables are completed.
 
 ### Project Poster
 
-- [VR Anatomy Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-VR-Anatomy-VR-Based-Educational-Interactive-Human-Anatomy-Training-Platform/blob/main/docs/forms/VR%20ANATOMY%20POSTER.pdf)
+- [VR Anatomy Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-VR-Anatomy-VR-Based-Educational-Interactive-Human-Anatomy-Training-Platform/raw/main/docs/forms/VR%20ANATOMY%20POSTER.pdf)
 
 ### Planned Documents
 - Conclusion & Future Work
