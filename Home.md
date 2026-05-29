@@ -50,6 +50,7 @@ The list will be expanded as new deliverables are completed.
 - [Testing & Validation](Testing-&-Validation)
 - [Conclusion & Future Work](Conclusion-&-Future-Work) 
 - [Project Report (CENG 408)](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-VR-Anatomy-VR-Based-Educational-Interactive-Human-Anatomy-Training-Platform/main/docs/forms/Project%20Report%28Ceng%20408%29.pdf)
+- [Final Presentation](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-VR-Anatomy-VR-Based-Educational-Interactive-Human-Anatomy-Training-Platform/main/docs/forms/Final%20Presentation.pdf)
 
 ### Project Poster
 
